@@ -1,0 +1,16 @@
+# Powerball Analytics
+pandas
+numpy
+matplotlib
+plotly
+
+# SuperWallet Analytics
+web3
+python-dotenv
+requests
+
+# Crypto Sentiment Tracker
+tweepy
+textblob
+vaderSentiment
+jupyter
